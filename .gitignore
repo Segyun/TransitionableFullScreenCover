@@ -142,3 +142,9 @@ xcuserdata
 **/xcshareddata/WorkspaceSettings.xcsettings
 
 # End of https://www.toptal.com/developers/gitignore/api/macos,xcode,swift,swiftpackagemanager
+
+# Exception for Example project files
+
+!Example/Example.xcodeproj/
+!Example/Example.xcodeproj/project.pbxproj
+!Example/Example.xcodeproj/project.xcworkspace/

@@ -10,6 +10,7 @@
 
 import SwiftUI
 
+/// Executes a closure with the specified transaction and calls a completion handler when the transaction finishes.
 func withTransaction<Result>(
     _ transaction: Transaction,
     _ body: () throws -> Result,
@@ -21,7 +22,7 @@ func withTransaction<Result>(
         CATransaction.commit()
     }
 
-    let result = try withTransaction(transaction) {
+    let result: Result = try withTransaction(transaction) {
         return try body()
     }
 

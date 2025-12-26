@@ -10,6 +10,7 @@
 
 import SwiftUI
 
+/// Executes a closure without any animation.
 func withoutAnimation<Result>(
     _ body: () throws -> Result,
     completion: @escaping () -> Void = {}

@@ -39,7 +39,7 @@ public struct FullScreenCoverModifier<
                 .presentationBackground(Color.clear)
                 .allowsHitTesting(allowHitTesting)
             }
-            .onChange(of: isPresented) {
+            .onChange(of: isPresented, initial: true) {
                 if isPresented {
                     showCover()
                 } else {

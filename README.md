@@ -1,6 +1,6 @@
 # TransitionableFullScreenCover
 
-[![Swift](https://img.shields.io/badge/Swift-5.5+-orange.svg)](https://swift.org)
+[![Swift](https://img.shields.io/badge/Swift-5.9+-orange.svg)](https://swift.org)
 [![iOS](https://img.shields.io/badge/iOS-14.0+-blue.svg)](https://developer.apple.com/ios/)
 [![SPM](https://img.shields.io/badge/Swift_Package_Manager-compatible-green.svg)](https://swift.org/package-manager/)
 [![License](https://img.shields.io/badge/License-MIT-lightgrey.svg)](LICENSE)
